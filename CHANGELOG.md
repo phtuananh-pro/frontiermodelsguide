@@ -102,6 +102,10 @@ Both sections track significant published changes rather than every internal edi
 
 ## Website
 
+### [1.2] - 2026-12-10
+#### Added
+- Ask FMg page: embedded Hugging Face chatbot with explicit activation, companion code overview, localized SEO and privacy disclosure.
+
 ### [1.1] - 2026-11-24
 #### Changed
 - Improve SEO 
